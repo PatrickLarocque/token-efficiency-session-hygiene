@@ -1,0 +1,60 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0d0f11;
+  overflow: hidden;
+  cursor: default;
+}
+#stage {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+#stage .frame {
+  fill: #121416;
+  stroke: #1d2226;
+  stroke-width: 2;
+}
+#stage text {
+  user-select: none;
+}
+#hud {
+  position: fixed;
+  right: 22px;
+  bottom: 14px;
+  font: 15px 'Comic Shanns', monospace;
+  color: #4a525a;
+  letter-spacing: 1px;
+  pointer-events: none;
+}
+body.hide-hud #hud {
+  display: none;
+}
+#notes {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 40vh;
+  overflow: auto;
+  background: rgba(8, 10, 12, 0.95);
+  color: #ebe7df;
+  font: 21px/1.5 system-ui, sans-serif;
+  padding: 16px 28px 22px;
+  border-top: 2px solid #2b3137;
+  display: none;
+}
+#notes .nt {
+  font: 14px 'Comic Shanns', monospace;
+  color: #8a9199;
+  margin-bottom: 6px;
+}
+#notes .nx {
+  margin-top: 10px;
+  color: #8a9199;
+  font-size: 16px;
+}
+body.show-notes #notes {
+  display: block;
+}
